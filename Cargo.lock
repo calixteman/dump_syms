@@ -163,13 +163,14 @@ dependencies = [
 
 [[package]]
 name = "cab"
-version = "0.2.0"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "398bd970880c9b8f34539efdc4a7b86844b48863f98e53e540de49b92315f42e"
+checksum = "d789f1af9f1c827b64e2e442f23022e118a6dd34c20f29dc098b7f951f9b14aa"
 dependencies = [
  "byteorder",
  "chrono",
  "flate2",
+ "lzxd",
 ]
 
 [[package]]
@@ -918,6 +919,12 @@ checksum = "51b9bbe6c47d51fc3e1a9b945965946b4c44142ab8792c50835a980d362c2710"
 dependencies = [
  "cfg-if",
 ]
+
+[[package]]
+name = "lzxd"
+version = "0.1.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a45a5a51ee7aa22ca88f0df9dfc8cb24d8ebb18d728656ff70e80b67347f69a8"
 
 [[package]]
 name = "matches"
